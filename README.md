@@ -1,4 +1,6 @@
 # 📉 Predictive Analytics for Customer Retention
+![Uploading image.png…]()
+
 
 ![Python](https://img.shields.io/badge/Python-3.9+-blue?logo=python&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-1.3-orange?logo=scikit-learn&logoColor=white)
